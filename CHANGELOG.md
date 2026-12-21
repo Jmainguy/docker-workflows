@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.2](https://github.com/Jmainguy/docker-workflows/compare/v4.0.1...v4.0.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh workflow dependencies ([5c05627](https://github.com/Jmainguy/docker-workflows/commit/5c056272eca014e0a17dea99657a91782321000c))
+
 ## [4.0.1](https://github.com/Jmainguy/docker-workflows/compare/v4.0.0...v4.0.1) (2026-08-23)
 
 
